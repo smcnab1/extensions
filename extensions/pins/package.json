@@ -532,7 +532,7 @@
     "@raycast/utils": "^1.19.1",
     "@types/papaparse": "^5.3.8",
     "@types/xml-js": "^1.0.0",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "placeholders-toolkit": "^0.1.5",
     "xml-js": "^1.6.11",
     "yaml": "^2.3.2"
