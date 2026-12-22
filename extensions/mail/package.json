@@ -247,7 +247,7 @@
     "juice": "^9.1.0",
     "mailparser": "^3.9.31",
     "mime-types": "^2.1.35",
-    "plist": "^3.1.0",
+    "plist": "^5.0.1",
     "string-strip-html": "^13.4.12",
     "turndown": "^7.2.0",
     "utf8": "^3.0.0"
